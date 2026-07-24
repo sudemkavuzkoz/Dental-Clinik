@@ -1,1 +1,1 @@
-# Dental-Clinik
+# Dental-Clinic
